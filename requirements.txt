@@ -1,0 +1,82 @@
+# PeriodCare AI - Python Dependencies
+# Updated with Desktop Push Notifications + Email
+
+# ============================================================================
+# CORE REQUIREMENTS (Essential)
+# ============================================================================
+
+# LLM Integration - Google Gemini
+google-generativeai>=0.3.0
+
+# Date/Time utilities
+python-dateutil>=2.8.2
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Desktop Push Notifications (NEW!)
+plyer>=2.1.0
+
+# ============================================================================
+# BUILT-IN (No Installation Needed)
+# ============================================================================
+
+# Email via Gmail - uses Python built-in smtplib
+# JSON storage - uses Python built-in json
+# Async operations - uses Python built-in asyncio
+
+# ============================================================================
+# OPTIONAL REQUIREMENTS (For Advanced Features)
+# ============================================================================
+
+# Alternative notification systems (uncomment if needed)
+# python-telegram-bot>=20.0  # Telegram bot notifications
+# pywhatkit>=5.4             # WhatsApp Web automation
+
+# Real delivery APIs (uncomment if available)
+# requests>=2.31.0           # HTTP requests
+# dunzo-api>=1.0.0           # Dunzo delivery (if available)
+
+# Database support (uncomment for production)
+# redis>=5.0.0               # Distributed sessions & caching
+# psycopg2-binary>=2.9.0     # PostgreSQL database
+# sqlalchemy>=2.0.0          # ORM for database
+
+# Monitoring & observability (uncomment for production)
+# prometheus-client>=0.17.0  # Metrics collection
+# opentelemetry-api>=1.20.0  # Distributed tracing
+
+# ============================================================================
+# DEVELOPMENT REQUIREMENTS
+# ============================================================================
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.0.0           # Code formatting
+flake8>=6.0.0          # Linting
+mypy>=1.5.0            # Type checking
+isort>=5.12.0          # Import sorting
+
+# Documentation
+sphinx>=7.0.0          # Documentation generation
+
+# ============================================================================
+# INSTALLATION NOTES
+# ============================================================================
+#
+# Minimal installation (for demo):
+#   pip install google-generativeai python-dateutil python-dotenv plyer
+#
+# Full installation:
+#   pip install -r requirements.txt
+#
+# Desktop notifications troubleshooting:
+#   - Windows: Works out of the box
+#   - Mac: May need to allow Python in System Preferences → Notifications
+#   - Linux: sudo apt-get install notify-osd (Ubuntu/Debian)
+#
+# ============================================================================
