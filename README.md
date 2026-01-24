@@ -1,5 +1,5 @@
-# PeriodCare-AI
-PeriodCare AI: Multi-agent LLM health assistant for period prediction, supply management, medical care coordination, and personalized insight
+#Rhythm Agent
+Rhythm Agent: Multi-agent LLM health assistant for period prediction, supply management, medical care coordination, and personalized insight
 ┌─────────────────────────────────────────────────────────────┐
 │                  PeriodCare Orchestrator                    │
 │                   (Main Coordinator)                        │
