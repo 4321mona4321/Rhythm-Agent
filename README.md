@@ -1,4 +1,3 @@
-Rhythm Agent 
 Rhythm Agent: Multi-agent LLM health assistant for period prediction, supply management, medical care coordination, and personalized insight
 Rhythm Agent is an interactive, multi-agent Python CLI assistant for menstrual cycle tracking, period prediction, smart supply list generation, family email/push notifications, and preparing for medical consultations. It coordinates specialized agents with persistent JSON memory, session checkpoints, and full execution observability.
 ---
